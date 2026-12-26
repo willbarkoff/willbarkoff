@@ -1,4 +1,4 @@
-#### 👋 Hiya
+#### 👋 G'day
 ##### I'm Will Barkoff, a student by day and a developer by night. I'm indecisive at dusk. 
 
 ---
@@ -15,4 +15,4 @@ Here are some things I've written recently.
 Read more at my website, [willbarkoff.dev](https://willbarkoff.dev).
 
 ---
-_This page was last generated on December 25, 2026 at 11:51AM_
+_This page was last generated on December 26, 2026 at 11:20AM_
