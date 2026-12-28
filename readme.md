@@ -15,4 +15,4 @@ Here are some things I've written recently.
 Read more at my website, [willbarkoff.dev](https://willbarkoff.dev).
 
 ---
-_This page was last generated on December 27, 2026 at 11:29AM_
+_This page was last generated on December 28, 2026 at 1:45PM_
